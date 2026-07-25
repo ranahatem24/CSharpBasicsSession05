@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Common/Common.csproj" />
+  <Project Path="CSharpBasicsSession05/CSharpBasicsSession05.csproj" />
+</Solution>
